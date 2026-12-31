@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Rivers flash cards | GCSE Geography revision</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a1319">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<style>
+@font-face{font-family:Lexend;src:url(../font/lexend.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--land:#0d171e;--ink:#fff;--dim:#b9c6cd;--river:#5cc4e8;--deep:#0d171e;--panel:#15232c;--edge:#2a3e4a;--card:#f3f6f7;--cardink:#0d171e;--sun:#5cc4e8;--mi:#f7ce4a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--land);color:var(--ink);font:17px/1.55 Lexend,Verdana,Arial,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+button{font:inherit;color:inherit;cursor:pointer;min-height:48px;border:0;border-radius:6px;padding:10px 18px;background:none}
+:focus-visible{outline:3px solid var(--mi);outline-offset:3px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(32px,7vw,46px);line-height:1.05;font-weight:700}
+h2{font-size:26px;line-height:1.15}
+.wrap{max-width:760px;margin:auto;padding:0 16px}
+.sun{background:var(--sun);color:#0d171e;font-weight:600}
+.quiet{border:1px solid #5b7280;font-weight:600}
+/* start page */
+header{position:relative;overflow:hidden;background:url(../pic/song-tees.jpg) 50% 45%/cover}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0d171e,#0d171ec0 60%,#0d171e80)}
+header .wrap{position:relative;z-index:1;padding-top:72px;padding-bottom:26px}
+header .quiet{margin-top:16px;border:1px solid #fff9}
+header p{margin-top:10px;max-width:34em}
+ol{list-style:none;margin:0;padding:0}
+.stop{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:stretch}
+.stop>svg{width:64px;height:100%;display:block}
+.stop button{border:1px solid var(--edge);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;width:100%;text-align:left;background:var(--panel);color:#fff;margin:7px 0;padding:14px 16px}
+.stop button:hover{border-color:var(--sun)}
+.stop b{font-size:19px;font-weight:600;line-height:1.25}
+.stop i{font-style:normal;font-size:15px;color:var(--dim);align-self:center;white-space:nowrap}
+.bar{grid-column:1/-1;height:6px;border-radius:3px;background:var(--edge);overflow:hidden}
+.bar u{display:block;height:100%;background:var(--sun)}
+.foot{padding:24px 16px 48px}
+.foot p{font-size:15px;margin-bottom:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.warn{background:var(--mi);color:#0d171e;padding:12px 16px;border-radius:6px;margin:14px 0}
+#toPrint{margin-top:14px}
+#offline{font-size:16px;font-weight:600;margin:4px 0 10px}
+#print{background:var(--panel);border:1px solid var(--edge);border-radius:6px;padding:20px 18px;margin-bottom:24px;scroll-margin-top:80px}
+#print p{margin:8px 0;font-size:17px}#print ul{margin:0 0 16px;padding-left:22px}#print li{margin:4px 0}
+#print a{display:grid;place-items:center;min-height:56px;padding:10px 18px;border-radius:6px;text-align:center;text-decoration:none}
+/* cards */
+#study,#pile{background:var(--deep);color:#fff;min-height:calc(100vh - 55px);min-height:calc(100dvh - 55px)}
+#study .wrap{min-height:calc(100vh - 55px);min-height:calc(100dvh - 55px);display:flex;flex-direction:column;gap:14px;padding-top:10px;padding-bottom:16px}
+.top{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.top button{padding-left:0}
+.top h2{font-size:18px;text-align:right}
+#card{cursor:pointer;flex:1;min-height:270px;max-height:460px;background:var(--card);color:var(--cardink);border-radius:6px;padding:22px 18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;width:100%;box-shadow:none}
+#card .q{font-size:clamp(22px,5.6vw,30px);font-weight:600;line-height:1.3}
+#card.pic{max-height:none;padding:16px 12px 10px;justify-content:flex-start;gap:12px}#card.pic .a{padding-top:10px}
+#qa{width:100%;display:flex;flex-direction:column;gap:12px;align-items:center}
+#fig{margin:0;width:100%;max-width:560px}#svg svg{display:block;width:100%;border-radius:10px;font-family:Arial,Helvetica,sans-serif}
+#cap{font-size:16px;line-height:1.35;min-height:2.7em;padding-top:8px;text-align:center}#cap:empty{display:none}
+.ctl{display:flex;justify-content:center;gap:10px;margin-top:4px}.ctl button{font-size:15px;min-height:44px;padding:6px 16px;background:#0d171e14;font-weight:600}
+#card.back .q{font-size:17px;font-weight:400;line-height:1.4}
+#card .a{font-size:clamp(22px,5.6vw,30px);font-weight:700;line-height:1.3;border-top:3px solid var(--sun);padding-top:14px;width:100%}
+#card .long{font-size:clamp(19px,4.8vw,24px)}
+#card small{display:block;font-size:17px;font-weight:400}
+.turn{animation:t .22s ease-out}@keyframes t{from{transform:scaleX(.1)}}
+@media(prefers-reduced-motion:reduce){.turn{animation:none}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two button,#show{min-height:64px;font-size:19px;font-weight:600}
+#show{width:100%}
+#no{background:#fff;color:#0d171e}
+#note{font-size:16px;line-height:1.35}#note:empty{display:none}
+.talk{display:flex;align-items:center;justify-content:center;gap:14px;min-height:26px}
+#read{flex:none;display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0d171e;font-weight:600;padding:8px 18px}
+#read.on{background:var(--sun)}
+.piles{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end}
+.stack{text-align:center;padding:4px}
+.stack div{height:44px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;margin-bottom:6px}
+.stack em{display:block;width:92px;height:5px;margin-top:1px;background:#fff;border-radius:1px}
+.stack.d em{background:var(--sun)}
+.stack span{font-size:16px;font-weight:600}
+.stack.d span{text-decoration:underline;text-underline-offset:4px}
+.mini{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px}
+.mini button{text-decoration:underline;text-underline-offset:4px;font-size:16px;padding:8px}
+.mini button:disabled{opacity:.45;cursor:default}
+#pile .wrap{padding-top:10px;padding-bottom:48px}
+#pile h2{margin:10px 0 6px}#pile h3{font-size:18px;margin:26px 0 8px}
+#pile li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--panel);border-radius:6px;padding:10px 10px 10px 16px;margin-bottom:8px}
+#pile li button{border:1px solid #5b7280;font-size:15px;font-weight:600}
+/* menu: the same four links as the main page */
+.menu{position:relative;z-index:2;background:#0a1319;border-bottom:1px solid var(--edge)}
+.menu .in{max-width:1160px;margin:auto;padding:0 20px;display:flex;justify-content:flex-end;gap:4px}
+.menu b{margin-right:auto;align-self:center;font-weight:600;font-size:18px}
+.menu a{display:grid;place-items:center;min-height:54px;padding:4px 14px 0;color:var(--dim);font-weight:500;font-size:16px;text-decoration:none;border-bottom:4px solid transparent}
+.menu a:hover{color:#fff}
+.menu a[aria-current]{color:#fff;border-color:var(--sun)}
+@media(max-width:640px){.menu b{display:none}.menu .in{padding:0 6px;justify-content:space-between}.menu a{flex:1 1 auto;padding:4px 6px 0}}
+@media(max-width:350px){.menu a{font-size:14px;padding:4px 3px 0}}
+body:has(#home:not([hidden])) .menu{position:sticky;top:0}
+@media(max-height:480px){body .menu{position:relative!important}}
+#lesson{display:grid;place-items:center;min-height:56px;padding:10px 18px;border-radius:6px;border:1px solid #5b7280;color:#fff;font-weight:600;text-align:center;text-decoration:none}
+</style></head><body>
+<nav class="menu" aria-label="Rivers site"><div class="in"><b>Rivers</b><a href="../#topics">Home</a><a href="../#videos">Videos</a><a href="../#songs">Songs</a><a href="#topics" aria-current="page">Flash cards</a></div></nav>
+<main id="home">
+<header><div class="wrap"><h1 tabindex="-1">Rivers flash cards</h1>
+<p>Read the question and say your answer. Then turn the card over. Get a card right twice in a row and it moves to your done pile.</p><button class="quiet" id="toPrint">Print paper cards</button></div></header>
+<div class="wrap"><p class="warn" id="nosave" hidden>This browser can't save your piles. They will be lost when you close this page.</p><p id="offline" role="status" hidden></p><ol id="stops"></ol></div>
+<div class="wrap foot"><section id="print"><h2 tabindex="-1">Print paper cards</h2>
+<p>The same 104 cards on A4 paper, with the answers on the back.</p>
+<ul><li>Print on both sides and choose “flip on long edge”.</li><li>Set the size to “Actual size” or 100%.</li><li>To print one topic, use the list of pages on page 2.</li><li>If your printer only prints on one side, page 1 shows you what to do.</li></ul>
+<a class="sun" href="rivers-flash-cards-to-print.pdf" target="_blank" rel="noopener">Open the cards to print (PDF, 28 pages)</a></section><p>Your piles are saved in this browser, on this device only. Nobody else can see them. The pictures are simple sketches and are not to scale.</p>
+<div class="row"><button class="quiet" id="seeAll">See my done pile</button><button class="quiet" id="reset">Start again</button></div>
+<div id="sure" hidden><p class="warn">Put every card back and clear all your progress?</p><div class="row"><button class="sun" id="resetYes">Yes, start again</button><button class="quiet" id="resetNo">No, keep my piles</button></div></div></div>
+</main>
+<main id="study" hidden><div class="wrap">
+<div class="top"><button id="back">‹ All cards</button><h2 id="name" tabindex="-1"></h2></div>
+<div id="card"><div id="qa" aria-live="polite"></div><figure id="fig" hidden><div id="svg" aria-hidden="true"></div><figcaption id="cap"></figcaption><div class="ctl"><button id="play"></button><button id="step">Next step</button></div></figure></div>
+<div class="talk"><p id="note" role="status"></p><button id="read" hidden><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9z" fill="currentColor"/><path d="M15 9q2.5 3 0 6M17.5 6.5q5 5.5 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span id="readt">Read to me</span></button></div>
+<button class="sun" id="show">Show answer</button>
+<div class="two" id="mark"><button id="no">Try again</button><button class="sun" id="yes">Got it</button></div>
+<div class="two" id="end"><button id="again" class="quiet">Do these again</button><button id="next" class="sun">Pick more cards</button></div>
+<a id="lesson" hidden>Videos and song for this topic</a>
+<div class="piles"><div class="stack"><div id="sl"></div><span id="nl"></span></div><button class="stack d" id="toPile"><div id="sd"></div><span id="nd"></span></button></div>
+<div class="mini"><button id="now">Move to done now</button><button id="undo">Undo</button></div>
+</div></main>
+<main id="pile" hidden><div class="wrap"><div class="top"><button id="pback">‹ Back</button></div><h2 id="pname" tabindex="-1">Done pile</h2><p id="pinfo"></p><div id="plist"></div></div></main>
+<script id="data" type="application/json">[
+{"id": "journey", "name": "A river's journey", "cards": [{"id": "journey-1", "q": "What is the start of a river called?", "a": "The source"}, {"id": "journey-2", "q": "What do we call the place where a river meets the sea or a lake?", "a": "The mouth"}, {"id": "journey-3", "q": "What is a drainage basin?", "a": "The area of land drained by a river and its tributaries"}, {"id": "journey-4", "q": "What does a long profile show?", "a": "How steep the river is from source to mouth.\nSteep in the upper course, gentle in the lower course."}, {"id": "journey-5", "q": "What does a cross profile show?", "a": "A slice across the river valley (a cross-section)"}, {"id": "journey-6", "q": "How does the shape of the valley change downstream?", "a": "Upper course: V-shaped with steep sides.\nLower course: wider and flatter."}, {"id": "journey-7", "q": "Tributaries add more water to a river. What happens to the river channel?", "a": "It gets wider and deeper, because the river erodes it"}, {"id": "journey-8", "q": "Does the velocity (speed) of a river increase or decrease as you go downstream?", "a": "It increases"}]},
+{"id": "erosion", "name": "Erosion", "cards": [{"id": "erosion-1", "q": "Name the 4 processes of erosion.", "a": "Hydraulic action\nAbrasion\nAttrition\nSolution"}, {"id": "erosion-2", "q": "What is hydraulic action?", "a": "The force of the water hitting the river bed and banks.\nIt traps air in cracks."}, {"id": "erosion-3", "q": "What is abrasion?", "a": "Rocks carried by the river scrape and wear away the bed and banks"}, {"id": "erosion-4", "q": "What is attrition?", "a": "Rocks carried by the river knock against each other"}, {"id": "erosion-5", "q": "Erosion by solution: what happens to the rocks?", "a": "They are dissolved by the water"}, {"id": "erosion-6", "q": "Which way does vertical erosion cut?", "a": "Downwards"}, {"id": "erosion-7", "q": "Which way does lateral erosion cut?", "a": "Sideways"}, {"id": "erosion-8", "q": "Stones hit each other.\nIs this abrasion or attrition?", "a": "Attrition\n(Abrasion is when stones hit the bed or banks.)"}]},
+{"id": "transport", "name": "Transport and deposition", "cards": [{"id": "transport-1", "q": "Name the 4 ways a river transports (carries) its load.", "a": "Traction\nSaltation\nSuspension\nSolution"}, {"id": "transport-2", "q": "What is traction?", "a": "Large boulders are rolled along the river bed"}, {"id": "transport-3", "q": "What is saltation?", "a": "Material is bounced along"}, {"id": "transport-4", "q": "What is suspension?", "a": "Fine, light material, like silt and clay, floats along in the water"}, {"id": "transport-5", "q": "Transport by solution: how is the material carried?", "a": "It is dissolved in the water"}, {"id": "transport-6", "q": "Does a river drop its load when its velocity (speed) increases or decreases?", "a": "When it decreases"}, {"id": "transport-7", "q": "Why does a slower river deposit (drop) its load?", "a": "It no longer has the energy to carry it"}, {"id": "transport-8", "q": "Which one is NOT a way of transporting material?\n\nTraction, suspension, deposition or saltation?", "a": "Deposition"}]},
+{"id": "waterfalls", "name": "Waterfalls, gorges and spurs", "cards": [{"id": "waterfalls-1", "q": "Which process is most important in the upper course: erosion or deposition?", "a": "Erosion"}, {"id": "waterfalls-2", "q": "Name 3 landforms found in the upper course of a river.", "a": "Any 3 of these:\nV-shaped valley\nInterlocking spurs\nWaterfall\nGorge"}, {"id": "waterfalls-3", "q": "What are interlocking spurs?", "a": "Areas of resistant (hard) rock that jut out into the valley"}, {"id": "waterfalls-4", "q": "A waterfall forms where there are two layers of rock. Which is on top: hard or soft?", "a": "Hard rock is on top.\nSofter rock is below."}, {"id": "waterfalls-5", "q": "Which 2 processes undercut the hard rock at a waterfall?", "a": "Hydraulic action and abrasion"}, {"id": "waterfalls-6", "q": "The hard rock is undercut and forms an overhang. What happens to the overhang?", "a": "It collapses, and the waterfall retreats (moves back) over time"}, {"id": "waterfalls-7", "q": "What is the pool at the bottom of a waterfall called?", "a": "Plunge pool"}, {"id": "waterfalls-8", "q": "A waterfall retreats and leaves a narrow valley with steep sides. What is it called?", "a": "A gorge"}]},
+{"id": "meanders", "name": "Meanders and oxbow lakes", "cards": [{"id": "meanders-1", "q": "What happens on the outside bend of a meander: erosion or deposition?", "a": "Erosion"}, {"id": "meanders-2", "q": "What happens on the inside bend of a meander: erosion or deposition?", "a": "Deposition"}, {"id": "meanders-3", "q": "What is the water like on the outside of a meander?", "a": "Deeper and faster"}, {"id": "meanders-4", "q": "What landform is made on the outside of a meander?", "a": "A river cliff"}, {"id": "meanders-5", "q": "What landform is made on the inside of a meander?", "a": "A slip-off slope"}, {"id": "meanders-6", "q": "What is the line of the fastest current called?", "a": "The thalweg"}, {"id": "meanders-7", "q": "The neck of a meander is usually cut through when the river has…\n\nhigh discharge or low discharge?", "a": "High discharge\n(Discharge is the volume of water flowing in the river.)"}, {"id": "meanders-8", "q": "The river cuts through the neck of a meander. How does the old bend become an oxbow lake?", "a": "Deposition blocks off the old meander"}]},
+{"id": "floodplains", "name": "Floodplains, levees and estuaries", "cards": [{"id": "floodplains-1", "q": "What is a floodplain?", "a": "The wide, flat area on either side of a river"}, {"id": "floodplains-2", "q": "How is a floodplain made?", "a": "Floods deposit (drop) layers of silt"}, {"id": "floodplains-3", "q": "In a flood, larger sediment is dropped on the river banks. What landform does this make?", "a": "Levees"}, {"id": "floodplains-4", "q": "When a river floods, which sediment is dropped first: larger or fine?", "a": "Larger (coarser) sediment"}, {"id": "floodplains-5", "q": "What is an estuary?", "a": "The place where the river meets the sea"}, {"id": "floodplains-6", "q": "In which course of the river do you find an estuary?", "a": "The lower course"}, {"id": "floodplains-7", "q": "Why is sediment dropped in an estuary?", "a": "River and sea currents push against each other, so the water slows down"}, {"id": "floodplains-8", "q": "Mudflats form in an estuary. What can they develop into?", "a": "Salt marshes"}]},
+{"id": "tees", "name": "River Tees case study", "cards": [{"id": "tees-1", "q": "Where in England is the River Tees?", "a": "The north east"}, {"id": "tees-2", "q": "Where is the source of the River Tees?", "a": "The Pennine Hills"}, {"id": "tees-3", "q": "Where is the mouth of the River Tees?", "a": "Middlesbrough, where it joins the North Sea"}, {"id": "tees-4", "q": "About how long is the River Tees?", "a": "About 128 km"}, {"id": "tees-5", "q": "What are the rocks like in the upper course of the River Tees?", "a": "Hard and impermeable\n(Water cannot pass through them.)"}, {"id": "tees-6", "q": "What shape is the valley in the upper course of the Tees? What made it?", "a": "V-shaped.\nVertical erosion made it."}, {"id": "tees-7", "q": "Name a waterfall on the River Tees.", "a": "High Force"}, {"id": "tees-8", "q": "How high is High Force?", "a": "21 metres"}, {"id": "tees-9", "q": "What is the hard rock at High Force called?", "a": "Whinstone"}, {"id": "tees-10", "q": "Why did a waterfall form at High Force?", "a": "Hard rock lies above softer rock. The river could not erode the hard rock, so a step formed."}, {"id": "tees-11", "q": "Near which place can you see meanders in the middle course of the Tees?", "a": "Barnard Castle"}, {"id": "tees-12", "q": "Name a large meander in the lower course of the Tees.", "a": "Sockburn meander, near Yarm"}, {"id": "tees-13", "q": "Name 2 landforms made by deposition in the lower course of the Tees.", "a": "Floodplains and levees"}, {"id": "tees-14", "q": "What can you find in the large estuary of the River Tees?", "a": "Mudflats and sandbanks"}, {"id": "tees-15", "q": "Name a protected area in the Tees estuary.", "a": "Seal Sands"}, {"id": "tees-16", "q": "Why are parts of the Tees estuary protected?", "a": "They support the wildlife in the area"}]},
+{"id": "flooding", "name": "Why rivers flood", "cards": [{"id": "flooding-1", "q": "Name 3 physical (natural) causes of flooding.", "a": "Heavy or long-lasting rain\nImpermeable rock\nSteep slopes"}, {"id": "flooding-2", "q": "Name 3 human causes of flooding.", "a": "Urbanisation (building towns)\nDeforestation (cutting down trees)\nAgriculture (farming)"}, {"id": "flooding-3", "q": "What 2 kinds of rain make flooding more likely?", "a": "Torrential (very heavy) rainstorms\nRain that lasts for a long time"}, {"id": "flooding-4", "q": "Why does impermeable rock make flooding more likely?", "a": "Water cannot soak in, so there is more surface runoff"}, {"id": "flooding-5", "q": "Why do steep slopes make flooding more likely?", "a": "Water flows quickly into the river"}, {"id": "flooding-6", "q": "Why does building towns make flooding more likely?", "a": "Towns have impermeable surfaces, so water cannot soak in"}, {"id": "flooding-7", "q": "Cutting down trees and farming can leave soil bare. Why does this make flooding more likely?", "a": "More water runs off the surface"}, {"id": "flooding-8", "q": "Which rock lets water pass through and reduces the risk of flooding: permeable or impermeable?", "a": "Permeable"}]},
+{"id": "hydrographs", "name": "Flood hydrographs", "cards": [{"id": "hydrographs-1", "q": "What does a flood hydrograph show?", "a": "How a river reacts to rainfall"}, {"id": "hydrographs-2", "q": "What 2 things are shown on a flood hydrograph?", "a": "Rainfall and discharge"}, {"id": "hydrographs-3", "q": "What is discharge?", "a": "The volume of water flowing in a river"}, {"id": "hydrographs-4", "q": "What do the bars on a hydrograph show?", "a": "Rainfall (precipitation)"}, {"id": "hydrographs-5", "q": "What does the line on a hydrograph show?", "a": "The river's discharge"}, {"id": "hydrographs-6", "q": "What does lag time tell you?", "a": "How quickly water gets into the river channel"}, {"id": "hydrographs-7", "q": "Which has the greater risk of flooding: a short lag time or a long lag time?", "a": "A short lag time"}, {"id": "hydrographs-8", "q": "Name 2 things that can change the shape of a hydrograph.", "a": "Any 2 of these:\nRock type\nLand use\nRelief (slopes)\nHow heavy the rain is"}]},
+{"id": "managing-floods", "name": "Managing floods", "cards": [{"id": "managing-floods-1", "q": "What is hard engineering?", "a": "Using artificial (man-made) structures to prevent or control flooding"}, {"id": "managing-floods-2", "q": "Name 2 types of hard engineering used on rivers.", "a": "Any 2 of these:\nDams and reservoirs\nChannel straightening\nEmbankments\nFlood relief channels"}, {"id": "managing-floods-3", "q": "Give 1 good point about hard engineering.", "a": "It is usually effective at reducing flooding and damage"}, {"id": "managing-floods-4", "q": "Give 1 bad point about hard engineering.", "a": "Either of these:\nIt is usually very expensive\nIt can harm people or the environment"}, {"id": "managing-floods-5", "q": "What is soft engineering?", "a": "Working with natural processes to manage flood risk"}, {"id": "managing-floods-6", "q": "Name 2 types of soft engineering used on rivers.", "a": "Any 2 of these:\nFlood warnings and preparation\nFlood plain zoning\nPlanting trees\nRiver restoration"}, {"id": "managing-floods-7", "q": "How does soft engineering help to prevent flooding?", "a": "It reduces and slows the water moving into the river channel"}, {"id": "managing-floods-8", "q": "Give 1 bad point about soft engineering.", "a": "Either of these:\nFlood warnings may not come in time\nTrees can be slow to grow"}]},
+{"id": "banbury", "name": "Banbury case study", "cards": [{"id": "banbury-1", "q": "In which 2 years did Banbury flood?", "a": "1998 and 2007"}, {"id": "banbury-2", "q": "What happened in the 1998 Banbury flood?", "a": "The railway station closed and roads were shut"}, {"id": "banbury-3", "q": "How much damage did the 1998 Banbury flood cause?", "a": "£12.5 million"}, {"id": "banbury-4", "q": "How much did the Banbury flood scheme cost?", "a": "£18.5 million"}, {"id": "banbury-5", "q": "Which road was raised in Banbury?", "a": "The A361"}, {"id": "banbury-6", "q": "Why was the A361 raised?", "a": "So it can stay open during a flood"}, {"id": "banbury-7", "q": "What does the Banbury pumping station do?", "a": "It moves extra rainwater into the river downstream of Banbury"}, {"id": "banbury-8", "q": "What does the 400 m long earth embankment in Banbury protect?", "a": "The industrial estate\n(The embankment is 2 m high.)"}, {"id": "banbury-9", "q": "What is the Banbury flood storage area for?", "a": "Extra water builds up there during a flood"}, {"id": "banbury-10", "q": "How long is the earth embankment around the Banbury flood storage area?", "a": "2.9 km"}, {"id": "banbury-11", "q": "What was planted or made in Banbury to create new habitats?", "a": "Ponds, trees and hedgerows"}, {"id": "banbury-12", "q": "How do the new trees and ponds help to reduce flooding in Banbury?", "a": "They catch, soak up and store extra water"}, {"id": "banbury-13", "q": "How many houses and businesses does the Banbury scheme protect?", "a": "Over 400 houses and 70 businesses"}, {"id": "banbury-14", "q": "What is the value of the houses and businesses protected in Banbury?", "a": "Over £100 million"}, {"id": "banbury-15", "q": "Give 1 way the Banbury scheme helped people (social).", "a": "Any 1 of these:\nThe A361 can stay open\nNew footpaths and green areas\nLess anxiety about flooding"}, {"id": "banbury-16", "q": "Earth was dug up near Banbury to build the embankment. What did this create?", "a": "A small reservoir"}]}
+]</script>
+<script>{
+// Progress is stored by card id (topic-number). Keep ids the same when wording changes, or saved piles are lost.
+const T=JSON.parse(document.getElementById('data').textContent),KEY='rivers-v2-flash-cards',NEED=2;
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ALL={id:'all-topics',name:'All Rivers topics',cards:T.flatMap(t=>t.cards)};
+const decks=[ALL,...T];
+let S={},canSave=true;              // S[id] = times right in a row; NEED or more = done
+try{S=JSON.parse(localStorage.getItem(KEY))||{};localStorage.setItem(KEY,JSON.stringify(S))}catch(e){canSave=false}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){canSave=false;$('nosave').hidden=false}};
+const isDone=c=>(S[c.id]||0)>=NEED,nDone=d=>d.cards.filter(isDone).length;
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let deck=null,queue=[],flipped=false,last=null,shownAt=0,from='';
+const lines=t=>t.split('\n').map(l=>l===''?'<br>':/^\(|of these:$/.test(l)?`<small>${esc(l)}</small>`:`<div>${esc(l)}</div>`).join('');
+
+function home(){
+  $('nosave').hidden=canSave;$('sure').hidden=true;
+  $('stops').innerHTML=decks.map((d,i)=>{const n=nDone(d),k=d.cards.length,x=i%2?50:14,w=5+i*2.2;
+    return `<li class="stop"><svg viewBox="0 0 64 100" preserveAspectRatio="none" aria-hidden="true"><path d="M32 ${i?-1:25} C32 25 ${x} 28 ${x} 50 S32 75 32 101" fill="none" stroke="var(--river)" stroke-width="${w}" vector-effect="non-scaling-stroke"/></svg><button data-go="${d.id}"><b>${esc(d.name)}</b><i>${n===k?'All done':n+' of '+k+' done'}</i><span class="bar"><u style="width:${100*n/k}%"></u></span></button></li>`}).join('');
+}
+function start(d){deck=d;last=null;queue=shuffle(d.cards.filter(c=>!isDone(c)));flipped=false;draw('')}
+// Read aloud: one recording per side, voice/<card id>-q.mp3 and voice/<card id>-a.mp3, made by builder/voice_script.py and split_voice.py.
+let sound=null;
+function reading(on){$('read').classList.toggle('on',on);$('readt').textContent=on?'Stop reading':'Read to me'}
+function hush(){if(sound){const s=sound;sound=null;s.onended=s.onerror=null;s.pause();s.removeAttribute('src')}reading(false)}
+function readOut(){
+  if(sound)return hush();
+  const c=queue[0];if(!c)return;
+  const s=sound=new Audio('voice/'+c.id+(flipped?'-a':'-q')+'.mp3');
+  const fail=()=>{if(s!==sound)return;hush();$('note').textContent='The reading would not play. Check your internet and your sound, then try again.'};
+  s.onended=()=>{if(s===sound)hush()};s.onerror=fail;reading(true);if(/^The reading/.test($('note').textContent))$('note').textContent='';
+  const p=s.play();if(p&&p.catch)p.catch(fail);
+}
+function draw(msg){
+  hush();
+  const c=queue[0],done=nDone(deck),k=deck.cards.length;
+  $('name').textContent=deck.name;$('note').textContent=msg;
+  $('card').className=flipped?'back turn':'turn';void $('card').offsetWidth;
+    $('qa').innerHTML=!c?`<div class="q">All ${k} cards are in your done pile.</div>`
+    :`<div class="q">${lines(c.q)}</div>`+(flipped?`<div class="a${c.a.length>60||c.a.split('\n').length>3?' long':''}">${lines(c.a)}</div>`:'');
+  picture(flipped&&c&&typeof PICS!=='undefined'?PICS[c.id]:null);
+  $('show').hidden=!c||flipped;$('mark').hidden=!c||!flipped;$('end').hidden=!!c;$('lesson').hidden=!!c||deck===ALL;$('lesson').href='../#'+deck.id;$('now').hidden=!c;$('read').hidden=!c;$('undo').disabled=!last;
+  const st=n=>'<em></em>'.repeat(Math.min(7,Math.ceil(n/(k>16?16:k>8?3:2))));
+  $('sl').innerHTML=st(k-done);$('sd').innerHTML=st(done);
+  $('nl').textContent=`Still learning: ${k-done}`;$('nd').textContent=`Done pile: ${done}`;
+}
+// Answer pictures come from pictures.js. p.steps = pictures shown in turn; animate tags inside a picture = movement.
+let timer=0,playing=false,at=0,shown=null;
+function picture(p){
+  clearInterval(timer);shown=p||null;at=0;$('fig').hidden=!p;$('card').classList.toggle('pic',!!p);$('svg').innerHTML=$('cap').textContent='';if(!p)return;
+  frame();const moves=!!p.steps||/<animate/.test(p.s);$('play').parentNode.hidden=!moves;
+  if(moves)run(!matchMedia('(prefers-reduced-motion:reduce)').matches);
+}
+function frame(){const p=shown,f=p.steps?p.steps[at]:[p.s,''];$('svg').innerHTML=`<svg viewBox="${p.v}">${f[0]}</svg>`;$('cap').textContent=f[1]}
+function next(){at=(at+1)%shown.steps.length;frame()}
+function run(on){playing=on;clearInterval(timer);const g=$('svg').firstChild;
+  if(shown.steps){if(on)timer=setInterval(next,3000)}else if(on)g.unpauseAnimations();else g.pauseAnimations();
+  $('play').textContent=on?'Pause':'Play';$('step').hidden=on||!shown.steps}
+function flip(){if(!queue[0])return;flipped=!flipped;shownAt=Date.now();draw(flipped?'Did you get it right?':'')}
+function mark(kind){
+  const c=queue[0];if(!c||(kind!=='now'&&(!flipped||Date.now()-shownAt<300)))return;   // ignores an accidental double tap
+  last={q:[...queue],id:c.id,was:S[c.id]};queue.shift();flipped=false;let m;
+  if(kind==='no'){S[c.id]=0;queue.splice(Math.min(3,queue.length),0,c);m='No problem. You will see that card again soon.'}
+  else{S[c.id]=kind==='now'?NEED:(S[c.id]||0)+1;
+    if(isDone(c))m='Moved to your done pile.';else{queue.push(c);m='Good! One more time and it is done.'}}
+  save();draw(m);
+}
+function undo(){if(!last)return;queue=last.q;if(last.was===undefined)delete S[last.id];else S[last.id]=last.was;last=null;flipped=false;save();draw('Undone. Here is that card again.')}
+function pile(){
+  const d=from||ALL,ts=d===ALL||!from?T:[d],n=ts.reduce((s,t)=>s+nDone(t),0);
+  $('pname').textContent=from&&from!==ALL?'Done pile: '+d.name:'Done pile';
+  $('pinfo').textContent=n?'Put a card back if you want to practise it again.':'There are no cards here yet. Get a card right twice in a row to move it here.';
+  $('plist').innerHTML=ts.filter(nDone).map(t=>`<h3>${esc(t.name)}</h3><ol>${t.cards.filter(isDone).map(c=>`<li><span>${esc(c.q)}</span><button data-put="${c.id}" aria-label="Put back: ${esc(c.q)}">Put back</button></li>`).join('')}</ol>`).join('');
+}
+// Views: #topic-id opens a topic, #done-pile opens the pile, anything else is the start page
+function route(){
+  picture(null);hush();
+  const h=location.hash.slice(1),d=decks.find(x=>x.id===h),v=d?'study':h==='done-pile'?'pile':'home';
+  for(const x of['home','study','pile'])$(x).hidden=x!==v;
+  if(d){from=d;start(d)}else if(v==='pile')pile();else{from='';home()}
+  scrollTo(0,0);
+}
+const go=h=>{location.hash=h};
+addEventListener('hashchange',()=>{route();document.querySelector('main:not([hidden]) [tabindex]')?.focus({preventScroll:true})});
+$('stops').onclick=e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)};
+$('toPrint').onclick=()=>{$('print').scrollIntoView();document.querySelector('#print h2').focus({preventScroll:true})};
+$('back').onclick=$('next').onclick=()=>go('topics');
+$('card').onclick=e=>{if(!e.target.closest('.ctl'))flip()};$('show').onclick=flip;$('play').onclick=()=>run(!playing);$('step').onclick=next;$('read').onclick=readOut;
+addEventListener('pagehide',hush);document.addEventListener('visibilitychange',()=>{if(document.hidden)hush()});
+$('yes').onclick=()=>mark('yes');$('no').onclick=()=>mark('no');$('now').onclick=()=>mark('now');$('undo').onclick=undo;
+$('again').onclick=()=>{deck.cards.forEach(c=>delete S[c.id]);save();start(deck)};
+$('toPile').onclick=$('seeAll').onclick=()=>go('done-pile');
+$('pback').onclick=()=>go(from?from.id:'topics');
+$('plist').onclick=e=>{const b=e.target.closest('[data-put]');if(b){delete S[b.dataset.put];save();pile();$('pname').focus()}};
+$('reset').onclick=()=>{$('sure').hidden=false;$('resetNo').focus()};$('resetNo').onclick=()=>{$('sure').hidden=true;$('reset').focus()};
+$('resetYes').onclick=()=>{S={};save();home();scrollTo(0,0)};
+addEventListener('keydown',e=>{if($('study').hidden||e.repeat)return;
+  if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();flip()}else if(e.key==='ArrowLeft')mark('no');else if(e.key==='ArrowRight')mark('yes')});
+route();
+// Offline copy: sw.js (made by a build script) saves the cards, pictures and recordings on the device after the first visit.
+if('serviceWorker' in navigator)addEventListener('load',async()=>{
+  const say=t=>{$('offline').hidden=!t;$('offline').textContent=t},ok=()=>say('✓ Saved on this device. These cards work without the internet.');
+  try{
+    const g=await navigator.serviceWorker.register('../sw.js',{updateViaCache:'none'});
+    if(g.active)return ok();
+    say('Saving the cards so they work without the internet. Keep this page open for a minute.');
+    const w=g.installing||g.waiting;if(w)w.addEventListener('statechange',()=>{if(w.state==='redundant')say('')});
+    await navigator.serviceWorker.ready;ok();
+  }catch(e){say('')}
+});
+}</script><script src="pictures.js" async></script></body></html>

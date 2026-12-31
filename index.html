@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>Rivers | GCSE Geography revision</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a1319">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<style>
+@font-face{font-family:Lexend;src:url(font/lexend.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#0d171e;--panel:#15232c;--line:#2a3e4a;--ink:#fff;--dim:#b9c6cd;--ac:#5cc4e8;--up:#f39a3d;--mi:#f7ce4a;--hot:#ff7a59;--ok:#8ed6a5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Lexend,Verdana,Arial,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+h1,h2,h3,p{margin:0;font-weight:400}
+h1,h2,h3{font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+img,video{display:block;width:100%}
+a{color:var(--ac);text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--mi);outline-offset:3px}
+h1:focus{outline:none}
+.wrap{max-width:1160px;margin:auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:6px;background:var(--ac);color:#0d171e;font-weight:600;font-size:18px;line-height:1.25;text-decoration:none;text-align:center}
+.btn:hover{background:#8ad7f1}
+.line{background:none;color:#fff;border:1px solid #5b7280}.line:hover{background:var(--panel)}
+/* menu */
+.menu{position:sticky;top:0;z-index:2;background:#0a1319;border-bottom:1px solid var(--line)}
+.menu .wrap{display:flex;justify-content:flex-end;gap:4px;padding-top:0;padding-bottom:0}
+.menu b{margin-right:auto;align-self:center;font-weight:600;font-size:18px}
+.menu a{display:grid;place-items:center;min-height:54px;padding:4px 14px 0;color:var(--dim);font-weight:500;font-size:16px;text-decoration:none;border-bottom:4px solid transparent}
+.menu a:hover{color:#fff}
+.menu a[aria-current]{color:#fff;border-color:var(--ac)}
+@media(max-width:640px){.menu b{display:none}.menu .wrap{padding:0 6px;justify-content:space-between}.menu a{flex:1 1 auto;padding:4px 6px 0}}
+@media(max-width:350px){.menu a{font-size:14px;padding:4px 3px 0}}
+@media(max-height:480px){.menu{position:static}}
+/* start page */
+header{position:relative;overflow:hidden;min-height:clamp(440px,48vw,580px);display:flex;align-items:flex-end}
+header img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:60% 40%}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0d171e 0,#0d171ecc 34%,#0d171e00 80%),linear-gradient(90deg,#0d171ecc,#0d171e00 65%)}
+header .wrap{position:relative;z-index:1;width:100%;padding-top:140px;padding-bottom:36px}
+header small{display:inline-block;font-size:16px;font-weight:500;color:#fff;border-left:4px solid var(--ac);padding-left:12px}
+h1{font-size:clamp(52px,9vw,92px);line-height:1.02}
+header p{font-size:clamp(18px,2.2vw,21px);line-height:1.45;margin:12px 0 22px;max-width:27em;color:#e4ebee}
+.band{padding:36px 0 14px}
+.band:last-child{padding-bottom:56px}
+.band h2{font-size:clamp(23px,3.2vw,30px);line-height:1.2;margin-bottom:18px;border-left:5px solid var(--c);padding-left:14px}
+.tiles{display:flex;flex-wrap:wrap;gap:18px}
+.tiles a{flex:1 1 300px;display:block;background:var(--panel);color:#fff;border-radius:6px;overflow:hidden;text-decoration:none;border:1px solid var(--line)}
+.tiles a:hover{border-color:var(--ac)}
+.tiles img{aspect-ratio:16/9;object-fit:cover}
+.tiles div{padding:14px 18px 16px}
+.tiles b{display:block;font-size:19px;font-weight:600;line-height:1.3}
+.tiles span{font-size:15px;color:var(--dim)}
+.tiles .one{display:grid;grid-template-columns:1.4fr 1fr;align-items:center}
+.tiles .one img{height:100%;max-height:340px}
+.tiles .one div{padding:24px 28px}
+.tiles .one b{font-size:clamp(20px,3vw,28px);margin-bottom:4px}
+@media(max-width:640px){.tiles .one{display:block}.tiles .one img{height:auto;max-height:none}.tiles .one b{font-size:19px;margin:0}.tiles .one div{padding:14px 18px 16px}}
+footer{border-top:1px solid var(--line);color:var(--dim);padding:28px 0 48px;font-size:15px}
+footer p{max-width:52em;margin-bottom:10px}
+/* topic page */
+#topic{min-height:100vh}
+#view{max-width:900px;padding-top:14px;padding-bottom:64px}
+.back{display:inline-flex;align-items:center;min-height:48px;font-weight:500;text-decoration:none}
+#topic h1{font-size:clamp(32px,5.6vw,50px);line-height:1.12;margin:4px 0 6px}
+.step{margin-top:38px}
+.step>h2{display:flex;align-items:baseline;gap:12px;font-size:26px;line-height:1.2;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.step>h2 i{font-style:normal;color:var(--ac)}
+.clip+.clip{margin-top:40px}
+.clip h3{font-size:20px;line-height:1.3}
+.clip p{margin:2px 0 12px;color:var(--dim)}
+.clip video{aspect-ratio:16/9;background:#0a1319;border-radius:6px}
+.soon{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;margin-bottom:12px}
+.soon img{height:100%;object-fit:cover;filter:brightness(.5)}
+.soon b{position:absolute;left:0;bottom:22px;background:#0a1319e6;border-left:5px solid var(--mi);padding:10px 16px;font-weight:500;font-size:17px}
+.clip .say{min-height:3.7em;padding:10px 16px;margin:8px 0 0;border-radius:6px;background:var(--panel);color:#fff;font-size:18px;line-height:1.5;text-align:center;display:grid;place-items:center}
+.clip small{display:block;font-size:15px;font-weight:500;color:var(--ok);min-height:1.6em;margin-top:6px}
+.dl{min-height:48px;padding:8px 18px;margin-top:10px;font-size:16px;justify-self:start}
+.goes{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px}
+.goes .btn{flex:1 1 260px}
+.step>p{color:var(--dim)}
+/* just videos, just songs */
+#view.wide{max-width:1160px}
+.wide>p{max-width:40em;color:var(--dim)}
+.wide h2{font-size:clamp(22px,3.2vw,28px);line-height:1.2;margin:40px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:28px 22px}
+.grid .clip{margin:0}
+.grid small:empty{display:none}
+/* every clip in a row shares the same lines: title, question, video, words, tick, download, link */
+@supports(grid-template-rows:subgrid){
+.grid{row-gap:0}
+.grid .clip{display:grid;grid-template-rows:subgrid;grid-row:span 7;align-content:start;padding-bottom:28px}
+.grid .clip>h3{grid-row:1}.grid .clip>h3+p{grid-row:2}.grid .clip>video,.grid .clip>.soon{grid-row:3}.grid .clip>.say{grid-row:4}.grid .clip>small{grid-row:5}.grid .clip>.dl{grid-row:6}.grid .clip>p:last-child{grid-row:7}
+}
+.grid .clip .say{min-height:4.7em;font-size:16px}
+.next{margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
+.next .btn{width:100%}
+#topic p a{display:inline-block;padding:10px 0}
+</style></head><body>
+<main id="home">
+<nav class="menu" id="menu" aria-label="Main"></nav>
+<header><img src="pic/hero.jpg" alt=""><div class="wrap"><small>GCSE Geography</small><h1 tabindex="-1">Rivers</h1><p>Pick a topic. Watch the video, listen to the song, then test yourself with the flash cards.</p><a class="btn" id="go" href="#journey">Start here</a></div></header>
+<div id="bands"></div>
+<footer><div class="wrap"><p>The page remembers which videos you have watched, on this device only. Nobody else can see it.</p><p>Diagrams are not to scale, and hills are drawn taller than in real life.</p><p>Satellite pictures: contains modified Copernicus Sentinel data 2025 and 2026. River, lake, road and building shapes: © OpenStreetMap contributors, Overture Maps Foundation. Land height: Mapzen Terrain Tiles, using Copernicus EU-DEM, SRTM and © Environment Agency data.</p></div></footer>
+</main>
+<main id="topic" hidden><nav class="menu" id="menu2" aria-label="Main"></nav><div class="wrap" id="view"></div></main>
+<script src="captions.js"></script>
+<script src="videos.js"></script>
+<script>{
+// videos.js lists the videos that are ready. Any other video shows a "coming soon" picture. builder/add_videos.py writes videos.js and captions.js.
+// v = lesson videos [file, title, question, length]. s = song [file, title, length]. c = flash card topics [link, button].
+// A full song also has its size, and an MP3 to download in audio/ with the same file name.
+// Keep topic ids and file names the same, or students lose their ticks and saved links.
+const CARDS='cards/#';
+const T=[
+{id:'journey',name:"A river's journey",v:[['01',"A river's journey from source to mouth",'How does a river change as it flows to the sea?','4 min']],s:['sing-journey',18],c:[['journey','Flash cards']]},
+{id:'erosion',name:'Erosion, transport and deposition',v:[['02','Erosion, transportation and deposition','What work does a river do?','4½ min']],s:['sing-erosion',69],c:[['erosion','Erosion cards'],['transport','Transport and deposition cards']]},
+{id:'waterfalls',name:'Waterfalls, gorges and spurs',v:[['03','Waterfalls, gorges and interlocking spurs','How do waterfalls and gorges form?','4½ min']],s:['sing-waterfalls',19],c:[['waterfalls','Flash cards']]},
+{id:'meanders',name:'Meanders and oxbow lakes',v:[['04','Meanders and oxbow lakes','How can a bend in a river turn into a lake?','4 min']],s:['sing-meanders',18],c:[['meanders','Flash cards']]},
+{id:'floodplains',name:'Floodplains, levees and estuaries',v:[['05','Floodplains, levees and estuaries','What does a river build when it floods, and when it meets the sea?','4 min']],s:['sing-floodplains',18],c:[['floodplains','Flash cards']]},
+{id:'tees',name:'The River Tees',v:[['06','The journey to the sea','Where does the River Tees go, and what does it pass on the way?','3½ min'],['07','High Force','Why is there a big waterfall on the River Tees?','4 min'],['08','Meanders to the sea','What landforms does the Tees make on its way to the sea?','4 min']],s:['song-tees',0,'The River Tees song','3 min','4 MB'],c:[['tees','Flash cards']]},
+{id:'flooding',name:'Why rivers flood',v:[['09','Why rivers flood','What makes a river more likely to flood?','4 min']],s:['sing-flooding',9],c:[['flooding','Flash cards']]},
+{id:'hydrographs',name:'Flood hydrographs',v:[['10','How to read a flood hydrograph','How can a graph show us that a river might flood?','4 min']],s:['sing-hydrographs',9],c:[['hydrographs','Flash cards']]},
+{id:'managing-floods',name:'Managing floods',v:[['11','Hard and soft engineering','How can people reduce the risk of flooding?','4 min']],s:['sing-managing-floods',27],c:[['managing-floods','Flash cards']]},
+{id:'banbury',name:'Banbury flood scheme',v:[['12','Why it needed protecting','What happened in Banbury, and why did something have to change?','3 min'],['13','What they built','How does the scheme protect Banbury from floods?','3½ min'],['14','Was it worth it?','What did the scheme mean for people, for money and for nature?','3½ min']],s:['song-banbury',0,'The Banbury song','3 min','5 MB'],c:[['banbury','Flash cards']]},
+{id:'whole-unit',name:'The Whole River Unit - Key Takeaways',v:[],s:['song-rivers',0,'The Rivers Key Takeaways song','4 min','6 MB'],c:[['all-topics','Flash cards on every topic']]}];
+const BANDS=[['How rivers shape the land','ac',0,5],['Case study: the River Tees','up',5,6],['Flooding','hot',6,9],['Case study: Banbury','mi',9,10],['Put it all together','ok',10,11]];
+const KEY='rivers-v2-student-page',$=i=>document.getElementById(i),url=f=>`video/${f}.mp4`;
+let seen={};try{seen=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const mark=f=>{seen[f]=1;try{localStorage.setItem(KEY,JSON.stringify(seen))}catch(e){}};
+const left=t=>t.v.filter(v=>!seen[v[0]]).length;
+const sub=t=>{const n=t.v.length,l=left(t);return n&&!t.v.some(v=>READY.includes(v[0]))?(n>1?n+' new videos coming soon':'New video coming soon'):!n?'Song and flash cards':!l?'✓ Watched':n>1?(l<n?`${n-l} of ${n} videos watched`:`${n} short videos`):`Video, ${t.v[0][3]}`};
+
+// Menu: #topics is the start page, #videos and #songs show everything of one kind, and Flash cards is its own page in cards/ with the same menu.
+const LISTS={videos:['Videos',listVideos],songs:['Songs',listSongs]};
+const menu=cur=>'<div class="wrap"><b>Rivers</b>'+[['#topics','Home'],['#videos','Videos'],['#songs','Songs'],['cards/','Flash cards']].map(([k,n])=>`<a href="${k}"${k==='#'+cur?' aria-current="page"':''}>${n}</a>`).join('')+'</div>';
+const go=(t,n)=>`<p><a href="#${t.id}">${n||'Go to this topic'}</a></p>`;
+const save=s=>s[4]?`<a class="btn line dl" href="audio/${s[0]}.mp3" download="${s[2]}.mp3" aria-label="Download ${s[2]}, MP3, ${s[4]}">Download song (MP3,&nbsp;${s[4].replace(' ','&nbsp;')})</a>`:'';
+function listVideos(){
+  return '<p>All the lesson videos, in order. The words show under each video as it plays.</p>'+BANDS.map(([h,,a,b])=>{const v=T.slice(a,b).flatMap(t=>t.v.map(x=>[t,x]));
+    return v.length?`<h2>${h}</h2><div class="grid">${v.map(([t,[f,n,q,l]])=>`<div class="clip"><h3>${n}</h3><p>${q} (${l.replace(' ','&nbsp;')})</p>${player(f,n)}${READY.includes(f)?`<p class="say" id="say-${f}" hidden></p>`:''}<small id="n-${f}" role="status">${seen[f]?'✓ Watched':''}</small>${go(t)}</div>`).join('')}</div>`:''}).join('');
+}
+function listSongs(){
+  const clip=(t,n,l)=>`<div class="clip"><h3>${n}</h3><p>${l}</p>${player(t.s[0],n)}<small id="n-${t.s[0]}" role="status"></small>${save(t.s)}${t.v.length?go(t):''}</div>`;
+  return '<h2>Full songs</h2><div class="grid">'+T.filter(t=>t.s[2]).sort((a,b)=>a.v.length-b.v.length).map(t=>clip(t,t.s[2],t.s[3])).join('')
+  +'</div><h2>Short clips from the Rivers Key Takeaways song</h2><div class="grid">'+T.filter(t=>!t.s[2]).map(t=>clip(t,t.name,t.s[1]>60?'1 min':t.s[1]+' seconds')).join('')+'</div>';
+}
+function list(k){$('view').className='wrap wide';$('view').innerHTML=`<h1 tabindex="-1">${LISTS[k][0]}</h1>`+LISTS[k][1]();document.querySelectorAll('#view video').forEach(wire)}
+function home(){
+  $('bands').innerHTML=BANDS.map(([h,c,a,b])=>`<section class="band" style="--c:var(--${c})"><div class="wrap"><h2>${h}</h2><div class="tiles">${T.slice(a,b).map(t=>`<a href="#${t.id}"${b-a===1?' class="one"':''}><img src="pic/tile-${t.id}.jpg" alt="" loading="lazy"><div><b>${t.name}</b><span>${sub(t)}</span></div></a>`).join('')}</div></div></section>`).join('');
+  const any=Object.keys(seen).length,n=T.find(t=>left(t))||T[T.length-1];
+  $('go').href='#'+n.id;$('go').textContent=any?'Carry on: '+n.name:'Start here';
+}
+const player=(f,label)=>!READY.includes(f)?`<div class="soon"><img src="pic/${f}.jpg" alt=""><b>${f<'a'?'New video':'New music video'} coming soon</b></div>`:`<video id="v-${f}" data-f="${f}" src="${url(f)}" poster="pic/${f}.jpg" controls playsinline preload="none" aria-label="${label}"></video>`;
+function topic(t){
+  const i=T.indexOf(t),nx=T[i+1];let k=0;const [sf,secs,st,sl]=t.s,step=(h,b)=>`<section class="step"><h2><i>${++k}</i>${h}</h2>${b}</section>`;
+  $('view').className='wrap';$('view').innerHTML=`<a class="back" href="#topics">‹ All topics</a><h1 tabindex="-1">${t.name}</h1>`
+  +(t.v.length?step('Watch',t.v.map(([f,n,q,l])=>`<div class="clip">${t.v.length>1?`<h3>${n}</h3>`:''}<p>${q} (${l.replace(' ','&nbsp;')})</p>${player(f,n)}${READY.includes(f)?`<p class="say" id="say-${f}">Press play. The words will show here.</p>`:''}<small id="n-${f}" role="status">${seen[f]?'✓ Watched':''}</small></div>`).join('')):'')
+  +step('Listen',`<div class="clip"><p>${st?`${st} (${sl})`:`Your part of the Rivers Key Takeaways song (${secs>60?'1 min':secs+' seconds'}). Play it a few times to help you remember it.`}</p>${player(sf,st||'Rivers Key Takeaways song, '+t.name)}<small id="n-${sf}" role="status"></small>${save(t.s)}${secs?'<p><a href="#whole-unit">Listen to the whole Rivers Key Takeaways song</a></p>':''}</div>`)
+  +step('Test yourself',`<p>Say your answer, then turn the card over.</p><div class="goes">${t.c.map(([h,n])=>`<a class="btn" href="${CARDS+h}">${n}</a>`).join('')}</div>`)
+  +`<div class="next"><a class="btn line" href="#${nx?nx.id:'topics'}">${nx?'Next: '+nx.name:'Back to all topics'}</a></div>`;
+  document.querySelectorAll('#view video').forEach(wire);
+}
+function wire(v){
+  const f=v.dataset.f,say=$('say-'+f),note=$('n-'+f),cues=typeof CAPS!=='undefined'&&CAPS[f]||[];
+  if(say&&cues.length){
+    const tr=v.addTextTrack('captions','English','en');cues.forEach(c=>tr.addCue(new VTTCue(...c)));tr.mode='hidden';   // the player's own CC button works in full screen
+    let was='';v.ontimeupdate=()=>{const c=cues.findLast?cues.findLast(c=>c[0]<=v.currentTime+.1):[...cues].reverse().find(c=>c[0]<=v.currentTime+.1);const s=c?c[2]:'';if(s!==was)say.textContent=was=s};
+  }else if(say)say.hidden=true;
+  v.onplay=()=>{if(say&&cues.length)say.hidden=false;document.querySelectorAll('#view video').forEach(o=>o!==v&&o.pause())};
+  v.onended=()=>{mark(f);if(say){note.textContent='✓ Watched'}};
+  let tried=false;                 // if the browser can't stream the file, fetch all of it and play that
+  v.onerror=async()=>{
+    if(tried){note.textContent='This video will not play here. Try another browser, or ask your teacher.';return}
+    tried=true;
+    try{const r=await fetch(url(f));if(!r.ok)throw 0;const rd=r.body.getReader(),a=[];let n=0;
+      for(;;){const {done,value}=await rd.read();if(done)break;a.push(value);n+=value.length;note.textContent=`Loading the video: ${(n/1e6).toFixed(1)} MB so far`}
+      if(!v.isConnected)return;v.src=URL.createObjectURL(new Blob(a,{type:'video/mp4'}));note.textContent='Ready. Press play.'}
+    catch(e){v.onerror()}
+  };
+}
+const ALIAS={transport:'erosion'};
+function route(){
+  if(location.hash==='#cards'){location.replace('cards/');return}
+  document.querySelectorAll('#view video').forEach(v=>{v.pause();if(v.src.startsWith('blob:'))URL.revokeObjectURL(v.src)});
+  const h=location.hash.slice(1),l=Object.hasOwn(LISTS,h),t=T.find(t=>t.id===(ALIAS[h]||h));
+  $('home').hidden=!!t||l;$('topic').hidden=!t&&!l;$('menu').innerHTML=menu('topics');$('menu2').innerHTML=menu(l?h:'');
+  if(t)topic(t);else if(l)list(h);else{$('view').innerHTML='';home()}
+  scrollTo(0,0);
+}
+addEventListener('hashchange',()=>{route();document.querySelector('main:not([hidden]) h1').focus({preventScroll:true})});
+route();
+}</script></body></html>
