@@ -1,2 +1,2 @@
 // Videos that are ready to watch. Written by add_videos.py.
-const READY=[];
+const READY=["01", "02"];
